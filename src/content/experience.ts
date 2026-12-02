@@ -12,7 +12,7 @@ export type ExperienceEntry = {
 
 export const experience: ExperienceEntry[] = [
   {
-    role: 'AI Engineer',
+    role: 'Software Engineer – AI & Backend Systems',
     organization: 'GLiTch LABS',
     period: '2025–Present',
     points: [

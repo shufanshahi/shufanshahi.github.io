@@ -1,7 +1,7 @@
 export const experience = [
   {
     company: "GLiTch LABS",
-    role: "Software Engineer",
+    role: "Software Engineer – AI & Backend Systems",
     date: "Oct 2026 — Present",
     desc: "Web applications, backend services and LLM systems.",
     bullets: [
